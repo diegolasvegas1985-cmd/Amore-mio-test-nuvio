@@ -4,7 +4,7 @@ workflows:
     max_build_duration: 60
     environment:
       vars:
-        ZIP_URL: ""
+        ZIP_URL: "https://example.com/archive.zip"
         GRADLE_TASK: "assembleDebug"
       java: 17
     scripts:
